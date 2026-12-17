@@ -1,0 +1,26 @@
+# Data
+data/
+*.parquet
+*.csv
+*.duckdb
+*.db
+*.sqlite
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+*.pyc
+
+# Frontend
+node_modules/
+.next/
+
+# Operating system
+Thumbs.db
