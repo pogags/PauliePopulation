@@ -1,0 +1,26 @@
+grade,feature,coefficient,effect,segment
+PSA 10,intercept,6.2451,,Charizard-only model
+PSA 10,log PSA 10 pop,0.0116,+0.01 (elasticity),Charizard-only model
+PSA 10,gem rate (per 10 points),-0.1353,-13% price per 10 points of gem rate,Charizard-only model
+PSA 10,log 10-to-9 pop ratio,-0.6735,-0.67 (elasticity),Charizard-only model
+PSA 10,era: Sword & Shield (2020-2022),-0.3655,-31% price,Charizard-only model
+PSA 10,era: Scarlet & Violet (2023-2025),-1.2709,-72% price,Charizard-only model
+PSA 10,era: XY (2014-2016),0.2632,+30% price,Charizard-only model
+PSA 10,era: Mega Evolution (2025-),-0.5494,-42% price,Charizard-only model
+PSA 10,era: WOTC (1999-2003),1.0635,+190% price,Charizard-only model
+PSA 10,type: Promo,0.1375,+15% price,Charizard-only model
+PSA 10,type: Secret / Hyper / Rainbow,1.1351,+211% price,Charizard-only model
+PSA 10,type: Special Illustration Rare,2.0631,+687% price,Charizard-only model
+PSA 9,intercept,4.7152,,Charizard-only model
+PSA 9,log PSA 9 pop,-0.025,-0.03 (elasticity),Charizard-only model
+PSA 9,gem rate (per 10 points),-0.0314,-3% price per 10 points of gem rate,Charizard-only model
+PSA 9,log 10-to-9 pop ratio,-0.4717,-0.47 (elasticity),Charizard-only model
+PSA 9,era: Sword & Shield (2020-2022),-0.4744,-38% price,Charizard-only model
+PSA 9,era: Scarlet & Violet (2023-2025),-1.1637,-69% price,Charizard-only model
+PSA 9,era: Mega Evolution (2025-),-0.3994,-33% price,Charizard-only model
+PSA 9,era: XY (2014-2016),0.2194,+25% price,Charizard-only model
+PSA 9,era: WOTC (1999-2003),2.3287,+926% price,Charizard-only model
+PSA 9,type: Promo,-0.0573,-6% price,Charizard-only model
+PSA 9,type: Secret / Hyper / Rainbow,1.1658,+221% price,Charizard-only model
+PSA 9,type: Holo Rare,-0.6835,-50% price,Charizard-only model
+PSA 9,type: Special Illustration Rare,2.3272,+925% price,Charizard-only model
