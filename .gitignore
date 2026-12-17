@@ -24,3 +24,9 @@ node_modules/
 
 # Operating system
 Thumbs.db
+.DS_Store
+*.env
+pipeline/data/
+
+# Built pages embed the scored price/pop data: keep them out of the public repo
+public/*.html

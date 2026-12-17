@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Underrated PSA Pokémon cards</title>
+<style>
+:root{--ink:#16181d;--quiet:#5d6470;--line:#e3e6ea;--bg:#fff;--card:#f5f6f8;--accent:#2563eb;--good:#15803d;--bad:#b91c1c;--warn:#b45309}
+@media (prefers-color-scheme:dark){:root{--ink:#eceef1;--quiet:#9aa3ae;--line:#2c3138;--bg:#111317;--card:#1a1d22;--accent:#60a5fa;--good:#4ade80;--bad:#f87171;--warn:#fbbf24}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:1120px;margin:0 auto;padding:28px 18px 70px}h1{font-size:30px;margin:0 0 4px}h2{font-size:21px;margin:42px 0 6px;padding-top:12px;border-top:1px solid var(--line)}h3{font-size:16px;margin:20px 0 6px}
+.sub,.note{color:var(--quiet)}.note{font-size:13.5px;margin:4px 0 10px}a{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13.5px;margin:14px 0 6px}nav a{text-decoration:none}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.box{background:var(--card);border-radius:12px;padding:14px}
+.pick b{display:block}.pick .s{font-size:26px;font-weight:700;color:var(--accent);margin:2px 0}.pick small,.box small{color:var(--quiet);display:block}
+.why{font-size:13px;margin-top:6px}.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 12px;font-size:13px;margin-top:6px}.kv>span:nth-child(odd){color:var(--quiet)}
+.finding{font-size:15px;margin:8px 0}.finding b{color:var(--accent)}
+.controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}.controls select,.controls input[type=text]{font:inherit;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink)}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{cursor:pointer;position:sticky;top:0;background:var(--bg);user-select:none;white-space:nowrap}th:hover{color:var(--accent)}td.n,th.n{text-align:right;white-space:nowrap}
+.wrap{overflow:auto;max-height:680px;border:1px solid var(--line);border-radius:10px}.tag{font-size:12px;padding:1px 6px;border-radius:6px;background:var(--card);white-space:nowrap}
+.u{color:var(--good);font-weight:600}.c{color:var(--warn)}tr.row{cursor:pointer}tr.row:hover td{background:var(--card)}tr.detail td{background:var(--card);padding:14px}
+.bars{display:grid;grid-template-columns:210px 1fr 56px;gap:4px 10px;font-size:12.5px;align-items:center}.bar{height:10px;border-radius:3px;display:inline-block}
+.pos{background:var(--good)}.neg{background:var(--bad)}svg text{fill:var(--quiet);font-size:11px}dl{display:grid;grid-template-columns:160px 1fr;gap:8px 14px;font-size:14px}dt{font-weight:600}dd{margin:0;color:var(--quiet)}
+.mix{font-size:12px;color:var(--quiet)}ul.note li{margin:3px 0}
+</style></head><body><main>
+<h1>Underrated PSA Pokémon cards</h1>
+<p class="sub">The top 50 Pokémon by graded sales. Each PSA 10 and PSA 9 is priced against what it should sell for given its pop, true gem rate, 10s-per-9, era, card type and Pokémon demand. Built __DATE__.</p>
+<nav><a href="#read">How to read</a><a href="#findings">Key findings</a><a href="#picks">Top picks</a><a href="#charts">Charts</a><a href="#board">Scoreboard</a><a href="#top50">Top 50 Pokémon</a><a href="#segments">Eras &amp; card types</a><a href="#gem">Gem rates &amp; 10s vs 9s</a><a href="#drivers">What moves price</a><a href="#ratio">10-to-9 check</a><a href="#method">Data &amp; method</a></nav>
+
+<h2 id="read">How to read this page</h2>
+<dl>
+<dt>Expected price</dt><dd>What the model thinks a card's PSA 10 (or PSA 9) should sell for, based on cards like it: same era and card type, similar pop and gem rate, similarly popular Pokémon.</dd>
+<dt>Score</dt><dd>Expected price ÷ actual price. 1.0 = priced as expected; 2.0 = selling for half what similar cards fetch. 1.5+ is flagged "underrated". Below 1.0 = priced above expectation.</dd>
+<dt>Gem rate</dt><dd>PSA 10s ÷ every copy PSA has graded. 70% means 7 in 10 graded copies came back a 10.</dd>
+<dt>10s per 9</dt><dd>PSA 10 pop ÷ PSA 9 pop. Above 1 = more 10s than 9s exist; below 1 = more 9s than 10s. It varies a lot: many Sword &amp; Shield cards have 3–4 tens per nine, most vintage cards have 3+ nines per ten.</dd>
+<dt>Modern / vintage</dt><dd>Cards from 2014 on and WOTC cards (1999–2003) are modelled separately; they grade and price too differently to share one curve. Vintage scores rest on fewer cards and are less certain.</dd>
+<dt>"Check data"</dt><dd>The card's sales data looked unreliable (too few sales, other cards' sales mixed in, …). Still scored, but kept out of the fit and labelled.</dd>
+<dt>Drivers</dt><dd>Click any scoreboard row to see which features push that card's expected price up or down vs an average card in its segment.</dd>
+</dl>
+
+<h2 id="findings">Key findings</h2><div id="findings-body"></div>
+
+<h2 id="picks">Top picks</h2>
+<p class="note">Highest-scoring PSA 10s with clean data. "Why" names the features lifting each card's expected price most.</p>
+<h3>Modern (2014 on)</h3><div id="picks-modern" class="grid"></div>
+<h3>Vintage (WOTC 1999–2003) <span class="tag">thinner model, less certain</span></h3><div id="picks-vintage" class="grid"></div>
+
+<h2 id="charts">Charts</h2>
+<h3>Where every card lands</h3><p class="note">PSA 10 pop vs PSA 10 price, both log scale. Green = flagged underrated. Hover for details; click to open on TCGplayer.</p>
+<svg id="chart" viewBox="0 0 900 370" width="100%"></svg>
+<h3>Gem rate vs the PSA 10 premium</h3><p class="note">The easier a card is to gem, the smaller the price jump from PSA 9 to PSA 10. Cards with clean prices at both grades; orange = vintage.</p>
+<svg id="chart2" viewBox="0 0 900 370" width="100%"></svg>
+
+<h2 id="board">Scoreboard</h2>
+<p class="note">Click a column to sort; click a row for the full breakdown (pops at 10 / 9 / 8, both grades' prices and scores, and what drives the expected price).</p>
+<div class="controls"><select id="grade"><option>PSA 10</option><option>PSA 9</option></select>
+<select id="seg"><option value="">Modern + vintage</option><option>Modern (2014+)</option><option>Vintage (WOTC 1999-2003)</option></select>
+<select id="mon"><option value="">All Pokémon</option></select><select id="era"><option value="">All eras</option></select>
+<select id="type"><option value="">All card types</option></select><input type="text" id="q" placeholder="Search card, set or Pokémon">
+<label><input type="checkbox" id="flagged"> flagged only</label><label><input type="checkbox" id="clean" checked> hide "check data" cards</label><span id="count" class="note"></span></div>
+<div class="wrap"><table id="tbl"><thead></thead><tbody></tbody></table></div>
+
+<h2 id="top50">Top 50 Pokémon</h2>
+<p class="note">Ranked by graded sales (all grades and graders) across each Pokémon's 30 highest-priced cards. "Scored" = cards with pop data in this run.</p>
+<div class="wrap" style="max-height:540px"><table id="t50"><thead><tr><th class="n">#</th><th>Pokémon</th><th class="n">Graded sales</th><th class="n">Scored</th><th class="n">Median gem rate</th><th class="n">Median 10s/9</th><th class="n">Flagged</th><th>Best clean PSA 10 pick</th></tr></thead><tbody></tbody></table></div>
+
+<h2 id="segments">Eras &amp; card types</h2>
+<div class="grid"><div><h3>By era (PSA 10)</h3><table id="byera"></table></div><div><h3>By card type (PSA 10)</h3><table id="bytype"></table></div></div>
+
+<h2 id="gem">Gem rates &amp; 10s vs 9s</h2>
+<p class="note">Some gem rates really are very high, and some cards really do have more 9s than 10s. It depends on era: Sword &amp; Shield cards came off the press clean and are mostly submitted pre-screened, so many come back 10 two-thirds of the time or more. Vintage cards rarely gem. The counts are checked: PSA 10 + 9 + 8 never exceeds total graded, and every gem rate equals PSA 10 ÷ graded.</p>
+<div class="grid"><div><h3>Most 10s per 9</h3><div class="wrap" style="max-height:400px"><table id="moreten"></table></div></div><div><h3>Most 9s per 10</h3><div class="wrap" style="max-height:400px"><table id="morenine"></table></div></div></div>
+<p class="note" id="tencount"></p>
+
+<h2 id="drivers">What moves the price</h2><p class="note" id="fitnote"></p>
+<div class="wrap" style="max-height:none"><table id="coef"><thead></thead><tbody></tbody></table></div>
+<p class="note">Elasticity: +0.7 means a 1% rise in that feature goes with about 0.7% higher price. Era and card-type effects compare with the most common group in each segment.</p>
+
+<h2 id="ratio">The 10-to-9 check</h2>
+<p class="note">When PSA 10s outnumber PSA 9s, a 10 isn't scarce for that card, so its premium over a 9 should be small. Pick a threshold:</p>
+<div class="controls"><select id="thr"><option value="2">2:1 or more</option><option value="3">3:1 or more</option><option value="4">4:1 or more</option><option value="1.5">1.5:1 or more</option></select><span id="ratiocount" class="note"></span></div>
+<div class="wrap" style="max-height:420px"><table id="ratiot"></table></div>
+
+<h2 id="method">Data &amp; method</h2><div id="method-body" class="note"></div>
+<ul class="note">
+<li>A screen for cards worth a closer look, not investment advice. A low price can also mean low demand or a market that hasn't caught up.</li>
+<li>Print runs aren't published; era and card type stand in for them. Pops grow over time, so scores hold as of the build date.</li>
+<li>Special variants (staff, stamped, Master Ball, 1st Edition) are left out unless matched to their own pop row. Regional forms (Galarian Articuno) and multi-Pokémon cards are grouped under one Pokémon, which can overstate their demand.</li>
+<li>Era is set by the set's release date, so a promo set that began late in one era carries that era's label.</li>
+</ul>
+</main><script>
+const D=__DATA__;const $=s=>document.querySelector(s);const num=v=>parseFloat(v);const fmt=v=>isNaN(num(v))?"—":Math.round(num(v)).toLocaleString();const usd=v=>isNaN(num(v))?"—":"$"+Math.round(num(v)).toLocaleString();
+const pct=v=>isNaN(num(v))?"—":num(v).toFixed(1)+"%";const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const med=a=>{a=a.filter(x=>!isNaN(x)).sort((x,y)=>x-y);return a.length?(a.length%2?a[(a.length-1)/2]:(a[a.length/2-1]+a[a.length/2])/2):NaN};
+const by={};D.scores.forEach(s=>{(by[s.tcgplayer_id]=by[s.tcgplayer_id]||{})[s.grade]=s});const P10=D.scores.filter(s=>s.grade=="PSA 10");
+const nice=f=>f.replace(/^log PSA (10|9) pop$/,"pop at that grade").replace("gem rate (per 10 points)","gem rate").replace("log 10-to-9 pop ratio","10s per 9").replace(/log Pokémon demand.*$/,"Pokémon demand");
+const mix=s=>{const r=num(s.ratio_10_to_9);return r>=1?`${r.toFixed(1)} tens per nine`:`${(1/r).toFixed(1)} nines per ten`};
+(function(){const gem=D.coefs.filter(x=>x.feature.startsWith("gem")&&x.grade=="PSA 10").map(x=>(x.effect.match(/[-+]\d+%/)||[""])[0]);
+const seg0=(D.coefs.find(x=>x.segment.startsWith("Modern"))||D.coefs[0]).segment;const c=D.coefs.filter(x=>x.segment==seg0&&x.grade=="PSA 10");const g=f=>(c.find(x=>x.feature.startsWith(f))||{}).effect||"";
+const dem=num(g("log Pokémon demand"));const sir=g("type: Special Illustration"),sv=g("era: Scarlet");
+const fl=P10.filter(s=>s.flag=="underrated").length,dirty=P10.filter(s=>s.in_fit!="yes").length;const more10=P10.filter(s=>num(s.ratio_10_to_9)>1).length;
+$("#findings-body").innerHTML=[`<p class="finding"><b>Gem rate is the biggest driver.</b> Every 10 points of gem rate goes with ${gem.join(" / ")} lower PSA 10 prices${gem.length>1?" (modern / vintage)":""}. When most copies grade 10, a 10 isn't special.</p>`,
+isNaN(dem)?"":`<p class="finding"><b>Demand for the Pokémon matters a lot.</b> A Pokémon whose other cards sell twice as much carries roughly ${Math.round((2**dem-1)*100)}% higher prices.</p>`,
+sir?`<p class="finding"><b>Special Illustration Rares carry a premium:</b> ${sir} vs a typical modern Ultra/Double Rare with the same pop and gem rate.</p>`:"",
+sv?`<p class="finding"><b>Scarlet &amp; Violet cards price low for their stats:</b> ${sv} vs the baseline era (the most common one${D.meta.focus?"":", Sun &amp; Moon"}), likely because far more were printed.</p>`:"",
+`<p class="finding"><b>10s vs 9s varies hugely by card.</b> ${more10} of ${P10.length} scored cards have more PSA 10s than 9s; the rest have more 9s. Once gem rate is known, the 10-to-9 ratio adds little.</p>`,
+`<p class="finding"><b>${fl} of ${P10.length} PSA 10s</b> score 1.5+ with clean data. ${dirty} more have data issues and are labelled.</p>`].join("")})();
+const short=e=>String(e).replace(/ \(.*\)$/,"");
+function label(k,v,s){const n=nice(k);if(n=="gem rate")return `${v>0?"low":"high"} gem rate (${num(s.gem_rate_pct).toFixed(0)}%)`;if(n=="Pokémon demand")return v>0?`popular Pokémon (${esc(s.pokemon)})`:`less in-demand Pokémon (${esc(s.pokemon)})`;
+if(k=="era")return `era: ${esc(short(s.era))}`;if(k=="card type")return `card type: ${esc(s.card_type)}`;if(n=="10s per 9")return `${v>0?"few":"many"} 10s per 9 (${num(s.ratio_10_to_9).toFixed(2)})`;if(n=="pop at that grade")return `pop (${fmt(s.grade=="PSA 10"?s.pop_psa10:s.pop_psa9)})`;return n}
+function why(s){const d=JSON.parse(s.drivers||"{}");return Object.entries(d).filter(([k,v])=>v>0).sort((a,b)=>b[1]-a[1]).slice(0,2).map(([k,v])=>`${label(k,v,s)} +${v}%`).join(", ")||"priced well below similar cards"}
+function pick(s){const o=by[s.tcgplayer_id]["PSA 9"];return `<div class="box pick"><small>${esc(s.pokemon)} · ${esc(s.era)} · ${esc(s.card_type)}</small><b><a href="${s.url}" target="_blank" rel="noopener">${esc(s.card)}</a></b><small>${esc(s.set)} ${esc(s.number)}</small><div class="s">${num(s.underrated_score).toFixed(2)}×</div>
+<div class="kv"><span>PSA 10</span><span>${usd(s.price_usd)} vs ${usd(s.predicted_usd)} expected · ${esc(s.sales)} sales</span><span>PSA 9</span><span>${o?`${usd(o.price_usd)} vs ${usd(o.predicted_usd)} · score ${num(o.underrated_score).toFixed(2)}`:"—"}</span>
+<span>Pop</span><span>${fmt(s.pop_psa10)} × 10 · ${fmt(s.pop_psa9)} × 9 · ${fmt(s.pop_psa8)} × 8 · ${fmt(s.graded_total)} graded</span><span>Gem rate</span><span>${pct(s.gem_rate_pct)} · ${mix(s)}</span></div><div class="why"><b>Why:</b> ${why(s)}</div></div>`}
+const isV=s=>s.release_date<"2003-06-01";const best=seg=>P10.filter(s=>(seg=="Vintage"?isV(s):!isV(s))&&s.flag=="underrated").sort((a,b)=>b.underrated_score-a.underrated_score);
+$("#picks-modern").innerHTML=best("Modern").slice(0,9).map(pick).join("")||'<p class="note">None this run.</p>';$("#picks-vintage").innerHTML=best("Vintage").slice(0,6).map(pick).join("")||'<p class="note">None this run.</p>';
+function scatter(id,pts,xf,yf,xl,yl,logx,col){if(!pts.length)return;const L=66,R=880,T=12,B=316;const tx=v=>logx?Math.log10(v):v;
+const xs=pts.map(p=>tx(xf(p))),ys=pts.map(p=>Math.log10(yf(p)));let x0=logx?Math.floor(Math.min(...xs)):0,x1=logx?Math.ceil(Math.max(...xs)):Math.ceil(Math.max(...xs)/10)*10,y0=Math.floor(Math.min(...ys)),y1=Math.ceil(Math.max(...ys));
+const X=v=>L+(v-x0)/(x1-x0)*(R-L),Y=v=>B-(v-y0)/(y1-y0)*(B-T);let g="";const xt=[];if(logx)for(let e=x0;e<=x1;e++)xt.push(e);else for(let e=0;e<=x1;e+=10)xt.push(e);
+xt.forEach(e=>g+=`<line x1="${X(e)}" x2="${X(e)}" y1="${T}" y2="${B}" stroke="currentColor" opacity=".08"/><text x="${X(e)}" y="${B+16}" text-anchor="middle">${logx?(10**e).toLocaleString():e+"%"}</text>`);
+for(let e=y0;e<=y1;e++)g+=`<line x1="${L}" x2="${R}" y1="${Y(e)}" y2="${Y(e)}" stroke="currentColor" opacity=".08"/><text x="${L-6}" y="${Y(e)+4}" text-anchor="end">${yl.startsWith("$")?"$"+(10**e).toLocaleString():(10**e)+"×"}</text>`;
+g+=`<text x="${(L+R)/2}" y="${B+36}" text-anchor="middle">${xl}</text><text x="14" y="${(T+B)/2}" transform="rotate(-90 14 ${(T+B)/2})" text-anchor="middle">${yl.replace(/^\$/,"")}</text>`;
+pts.forEach((p,i)=>{const c=col(p);g+=`<a href="${p.url}" target="_blank"><circle cx="${X(xs[i]).toFixed(1)}" cy="${Y(ys[i]).toFixed(1)}" r="${c?5:3.5}" fill="${c||"currentColor"}" opacity="${c?1:.28}"><title>${esc(p.card)} (${esc(p.set)}): ${p._t}</title></circle></a>`});
+$(id).innerHTML=g;$(id).style.color="var(--ink)"}
+scatter("#chart",P10.map(s=>Object.assign({},s,{_t:`pop ${fmt(s.pop_psa10)}, ${usd(s.price_usd)} vs ${usd(s.predicted_usd)} expected, gem ${pct(s.gem_rate_pct)}`})),s=>num(s.pop_psa10),s=>num(s.price_usd),"PSA 10 pop","$PSA 10 price (log)",true,s=>s.flag=="underrated"?"var(--good)":"");
+const both=P10.filter(s=>by[s.tcgplayer_id]["PSA 9"]&&s.in_fit=="yes"&&by[s.tcgplayer_id]["PSA 9"].in_fit=="yes").map(s=>{const o=by[s.tcgplayer_id]["PSA 9"];const pr=num(s.price_usd)/num(o.price_usd);return Object.assign({},s,{_p:pr,_t:`gem ${pct(s.gem_rate_pct)}, PSA 10 ${usd(s.price_usd)} = ${pr.toFixed(1)}× the PSA 9 at ${usd(o.price_usd)}`})}).filter(s=>s._p>=1);
+scatter("#chart2",both,s=>num(s.gem_rate_pct),s=>s._p,"Gem rate (PSA 10s ÷ all graded)","PSA 10 price ÷ PSA 9 price (log)",false,s=>s.segment.startsWith("Vintage")?"var(--warn)":"");
+const cols=[["card","Card"],["set","Set"],["era","Era"],["card_type","Type"],["pop_psa10","PSA 10 pop",1],["pop_psa9","PSA 9 pop",1],["gem_rate_pct","Gem rate",1],["ratio_10_to_9","10s per 9",1],["sales","Sales",1],["price_usd","Price",1],["predicted_usd","Expected",1],["underrated_score","Score",1],["flag","Flag"]];
+let sortKey="underrated_score",sortDir=-1,open=null;
+function fill(id,key){[...new Set(D.scores.map(s=>s[key]))].sort().forEach(v=>{const o=document.createElement("option");o.textContent=v;$(id).appendChild(o)})}
+fill("#mon","pokemon");fill("#era","era");fill("#type","card_type");
+function filt(){const g=$("#grade").value,sg=$("#seg").value,m=$("#mon").value,e=$("#era").value,t=$("#type").value,q=$("#q").value.toLowerCase(),f=$("#flagged").checked,cl=$("#clean").checked;
+return D.scores.filter(s=>s.grade==g&&(!sg||s.segment==sg)&&(!m||s.pokemon==m)&&(!e||s.era==e)&&(!t||s.card_type==t)&&(!q||(s.card+" "+s.set+" "+s.pokemon).toLowerCase().includes(q))&&(!f||s.flag)&&(!cl||s.in_fit=="yes"))}
+function cell(s,k){const v=s[k];if(k=="card")return `<a href="${s.url}" target="_blank" rel="noopener" onclick="event.stopPropagation()">${esc(v)}</a> <span class="tag">${esc(s.number)}</span><br><span class="mix">${esc(s.pokemon)}</span>`;
+if(k=="price_usd"||k=="predicted_usd")return usd(v);if(k=="gem_rate_pct")return pct(v);if(k=="pop_psa10"||k=="pop_psa9")return fmt(v);if(k=="ratio_10_to_9")return num(v).toFixed(2);
+if(k=="underrated_score")return `<span class="${num(v)>=1.5?(s.in_fit=="yes"?"u":"c"):""}">${num(v).toFixed(2)}</span>`;if(k=="flag")return s.flag?`<span class="${s.in_fit=="yes"?"u":"c"}">${esc(s.flag)}</span>`:"";return esc(v)}
+function detail(s){const a=by[s.tcgplayer_id]["PSA 10"],b=by[s.tcgplayer_id]["PSA 9"];const d=JSON.parse(s.drivers||"{}");const mx=Math.max(20,...Object.values(d).map(Math.abs));
+const bars=Object.entries(d).sort((x,y)=>Math.abs(y[1])-Math.abs(x[1])).map(([k,v])=>`<span>${label(k,v,s)}</span><span><span class="bar ${v>=0?"pos":"neg"}" style="width:${Math.abs(v)/mx*100}%"></span></span><span class="n">${v>0?"+":""}${v}%</span>`).join("");
+const g=x=>x?`${usd(x.price_usd)} actual · ${usd(x.predicted_usd)} expected · score ${num(x.underrated_score).toFixed(2)} · ${esc(x.sales)} sales${x.data_check?`<br><span class="c">${esc(x.data_check)}</span>`:""}`:"not scored";
+return `<div class="grid"><div class="kv"><span>PSA 10</span><span>${g(a)}</span><span>PSA 9</span><span>${g(b)}</span><span>10 ÷ 9 price</span><span>${a&&b?(num(a.price_usd)/num(b.price_usd)).toFixed(2)+"×":"—"}</span>
+<span>Pop</span><span>${fmt(s.pop_psa10)} × 10 · ${fmt(s.pop_psa9)} × 9 · ${fmt(s.pop_psa8)} × 8 · ${fmt(s.graded_total)} graded</span><span>Gem rate</span><span>${pct(s.gem_rate_pct)} · ${mix(s)}</span>
+<span>Released</span><span>${esc(s.release_date)} · ${esc(s.era)}</span><span>Rarity</span><span>${esc(s.rarity)} (${esc(s.card_type)})</span><span>Model</span><span>${esc(s.segment)}${s.in_fit=="yes"?"":" · kept out of the fit"}</span></div>
+<div><b style="font-size:13px">What drives this card's ${s.grade} expected price</b><span class="mix"> vs an average card in its segment</span><div class="bars" style="margin-top:6px">${bars}</div></div></div>`}
+function draw(){const r=filt().sort((a,b)=>{const x=a[sortKey],y=b[sortKey];return (isNaN(num(x))||isNaN(num(y))?String(x).localeCompare(y):num(x)-num(y))*sortDir});$("#count").textContent=`${r.length} cards`;
+$("#tbl thead").innerHTML="<tr>"+cols.map(([k,l,n])=>`<th class="${n?"n":""}" data-k="${k}">${l}${k==sortKey?(sortDir<0?" ▼":" ▲"):""}</th>`).join("")+"</tr>";
+$("#tbl tbody").innerHTML=r.map(s=>`<tr class="row" data-id="${s.tcgplayer_id}">`+cols.map(([k,l,n])=>`<td class="${n?"n":""}">${cell(s,k)}</td>`).join("")+"</tr>"+(open==s.tcgplayer_id+s.grade?`<tr class="detail"><td colspan="${cols.length}">${detail(s)}</td></tr>`:"")).join("");
+document.querySelectorAll("#tbl th").forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortDir=k==sortKey?-sortDir:-1;sortKey=k;draw()});
+document.querySelectorAll("#tbl tr.row").forEach(tr=>tr.onclick=()=>{const id=tr.dataset.id+$("#grade").value;open=open==id?null:id;draw()})}
+["#grade","#seg","#mon","#era","#type","#q","#flagged","#clean"].forEach(id=>$(id).addEventListener("input",draw));draw();
+if($("#glance")){const c=P10,cl=c.filter(s=>s.in_fit=="yes");const sc=med(cl.map(s=>num(s.underrated_score)));const eras=[...new Set(c.map(s=>s.era))];
+$("#glance").innerHTML=`<div class="grid"><div class="box"><small>Scored ${esc(D.meta.focus)} cards</small><div class="s" style="font-size:24px;font-weight:700">${c.length}</div><small>${cl.length} with clean PSA 10 data · ${c.filter(s=>s.flag=="underrated").length} flagged underrated</small></div>
+<div class="box"><small>Median gem rate</small><div style="font-size:24px;font-weight:700">${pct(med(c.map(s=>num(s.gem_rate_pct))))}</div><small>${c.filter(s=>num(s.ratio_10_to_9)>1).length} of ${c.length} have more PSA 10s than 9s</small></div>
+<div class="box"><small>Median score (clean PSA 10s)</small><div style="font-size:24px;font-weight:700">${isNaN(sc)?"—":sc.toFixed(2)}</div><small>${sc<1?`${esc(D.meta.focus)}s typically sell above what the model expects; part of that is a brand premium the demand feature doesn't fully capture`:`${esc(D.meta.focus)}s typically sell at or below what the model expects`}</small></div></div>
+<h3>Best PSA 10 by era</h3><div class="wrap" style="max-height:none"><table><tr><th>Era</th><th class="n">Cards</th><th class="n">Median gem</th><th>Best clean PSA 10</th><th class="n">Score</th><th class="n">Price vs expected</th></tr>${eras.map(e=>{const x=c.filter(s=>s.era==e);const b=x.filter(s=>s.in_fit=="yes").sort((p,q)=>q.underrated_score-p.underrated_score)[0];
+return `<tr><td>${esc(e)}</td><td class="n">${x.length}</td><td class="n">${pct(med(x.map(s=>num(s.gem_rate_pct))))}</td><td>${b?`<a href="${b.url}" target="_blank">${esc(b.card)}</a> <span class="mix">${esc(b.set)} ${esc(b.number)}</span>`:"—"}</td><td class="n">${b?num(b.underrated_score).toFixed(2):"—"}</td><td class="n">${b?`${usd(b.price_usd)} vs ${usd(b.predicted_usd)}`:"—"}</td></tr>`}).join("")}</table></div>`}
+if($("#t50"))$("#t50 tbody").innerHTML=D.top50.map(t=>{const c=P10.filter(s=>s.pokemon==t.pokemon);const bp=c.filter(s=>s.flag=="underrated").sort((a,b)=>b.underrated_score-a.underrated_score)[0];
+return `<tr><td class="n">${t.rank}</td><td>${esc(t.pokemon)}</td><td class="n">${fmt(t.graded_sales_top_cards)}</td><td class="n">${c.length}</td><td class="n">${c.length?pct(med(c.map(s=>num(s.gem_rate_pct)))):"—"}</td><td class="n">${c.length?med(c.map(s=>num(s.ratio_10_to_9))).toFixed(2):"—"}</td><td class="n">${c.filter(s=>s.flag=="underrated").length}</td><td>${bp?`<a href="${bp.url}" target="_blank">${esc(bp.card)}</a> <span class="mix">${esc(bp.set)} · ${num(bp.underrated_score).toFixed(2)}×</span>`:"—"}</td></tr>`}).join("");
+function summ(id,key){const rs=[...new Set(P10.map(s=>s[key]))].map(g=>{const c=P10.filter(s=>s[key]==g);return {g,n:c.length,gem:med(c.map(s=>num(s.gem_rate_pct))),r:med(c.map(s=>num(s.ratio_10_to_9))),price:med(c.map(s=>num(s.price_usd))),f:c.filter(s=>s.flag=="underrated").length}}).sort((a,b)=>b.n-a.n);
+$(id).innerHTML=`<tr><th>${key=="era"?"Era":"Card type"}</th><th class="n">Cards</th><th class="n">Median gem</th><th class="n">Median 10s/9</th><th class="n">Median PSA 10</th><th class="n">Flagged</th></tr>`+rs.map(x=>`<tr><td>${esc(x.g)}</td><td class="n">${x.n}</td><td class="n">${pct(x.gem)}</td><td class="n">${x.r.toFixed(2)}</td><td class="n">${usd(x.price)}</td><td class="n">${x.f}</td></tr>`).join("")}
+summ("#byera","era");summ("#bytype","card_type");
+const popt=rs=>`<tr><th>Card</th><th class="n">10s</th><th class="n">9s</th><th class="n">8s</th><th class="n">Graded</th><th class="n">Gem</th></tr>`+rs.map(s=>`<tr><td><a href="${s.url}" target="_blank">${esc(s.card)}</a><br><span class="mix">${esc(s.set)}</span></td><td class="n">${fmt(s.pop_psa10)}</td><td class="n">${fmt(s.pop_psa9)}</td><td class="n">${fmt(s.pop_psa8)}</td><td class="n">${fmt(s.graded_total)}</td><td class="n">${pct(s.gem_rate_pct)}</td></tr>`).join("");
+$("#moreten").innerHTML=popt(P10.slice().sort((a,b)=>b.ratio_10_to_9-a.ratio_10_to_9).slice(0,20));$("#morenine").innerHTML=popt(P10.slice().sort((a,b)=>a.ratio_10_to_9-b.ratio_10_to_9).slice(0,20));
+$("#tencount").textContent=`${P10.filter(s=>num(s.ratio_10_to_9)>1).length} of ${P10.length} cards have more PSA 10s than PSA 9s; ${P10.filter(s=>num(s.ratio_10_to_9)<1).length} have more 9s than 10s.`;
+const segs=[...new Set(D.coefs.map(c=>c.segment))];const keys=[];segs.forEach(sg=>["PSA 10","PSA 9"].forEach(g=>keys.push([sg,g])));
+const byF={};D.coefs.forEach(c=>{const f=nice(c.feature);(byF[f]=byF[f]||{})[c.segment+"|"+c.grade]=c.effect});
+$("#coef thead").innerHTML="<tr><th>Feature</th>"+keys.map(([sg,g])=>`<th>${esc(sg.replace(/ \(.*\)/,"").replace(" model",""))} ${g}</th>`).join("")+"</tr>";
+$("#coef tbody").innerHTML=Object.entries(byF).filter(([f])=>f!="intercept").map(([f,v])=>`<tr><td>${esc(f)}</td>${keys.map(([sg,g])=>`<td>${esc(v[sg+"|"+g]||"—")}</td>`).join("")}</tr>`).join("");
+$("#fitnote").textContent=Object.entries(D.fits).map(([g,f])=>`${g}: ${f.n} clean cards, explains ${Math.round((f.r2||0)*100)}% of price variation`).join(" · ");
+function ratio(){const t=num($("#thr").value);const rr=P10.filter(s=>num(s.ratio_10_to_9)>=t).sort((a,b)=>b.ratio_10_to_9-a.ratio_10_to_9);$("#ratiocount").textContent=`${rr.length} cards`;
+$("#ratiot").innerHTML=`<tr><th>Card</th><th>Set</th><th class="n">10s per 9</th><th class="n">Gem rate</th><th class="n">PSA 10</th><th class="n">PSA 9</th><th class="n">10 ÷ 9 price</th><th class="n">PSA 10 score</th></tr>`+(rr.map(s=>{const o=by[s.tcgplayer_id]["PSA 9"];return `<tr><td><a href="${s.url}" target="_blank">${esc(s.card)}</a></td><td>${esc(s.set)}</td><td class="n">${num(s.ratio_10_to_9).toFixed(2)}</td><td class="n">${pct(s.gem_rate_pct)}</td><td class="n">${usd(s.price_usd)}</td><td class="n">${o?usd(o.price_usd):"—"}</td><td class="n">${o?(num(s.price_usd)/num(o.price_usd)).toFixed(2)+"×":"—"}</td><td class="n">${num(s.underrated_score).toFixed(2)}</td></tr>`}).join("")||`<tr><td colspan="8" class="note">No card reaches this ratio.</td></tr>`)}
+$("#thr").addEventListener("input",ratio);ratio();
+const M=D.meta;$("#method-body").innerHTML=`<p><b>Prices:</b> median PSA 9 and PSA 10 sale prices (eBay + Fanatics Collect) from the PokemonPriceTracker API, pulled ${M.built}. ${fmt(M.pool_cards)} cards pulled across ${M.pool_pokemon} candidate Pokémon (each one's 30 highest-priced cards).</p>
+<p><b>Top 50:</b> candidates ranked by graded sales across those cards; the 50 highest kept.</p>
+<p><b>Pop &amp; gem rate:</b> PSA population at 10, 9, 8 and total graded, from PokeInvest set pages (built from PSA's population report), refreshed ${esc(M.refresh)}. ${M.pop_sets} sets read once each; ${fmt(M.pop_matched)} cards matched by set + card number + variant, ${fmt(M.pop_unmatched)} left unmatched rather than guessed. ${fmt(M.scored_cards)} ${M.focus?esc(M.focus)+" cards are shown (model fitted on "+fmt(M.model_cards)+" top-50 cards)":"top-50 cards are scored"}.</p>
+<p><b>Model:</b> robust (Huber) regression of log price on log pop at that grade, gem rate, log 10s-per-9, log Pokémon demand (graded sales on that Pokémon's <i>other</i> cards, so a card can't lift its own expectation), era and card type; separate fits for modern vs vintage and PSA 10 vs PSA 9. Fitted only on clean cards; every card is then scored. Cards with unusual feature combinations are labelled less reliable.</p>
+<p><b>Data checks</b> (card-grades kept out of the fit): ${M.reasons.map(([k,v])=>`${esc(k)} ${v}`).join(" · ")}.</p>`;
+</script></body></html>
