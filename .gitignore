@@ -1,38 +1,31 @@
-# Data
-data/
+# Credentials: never commit
+.env
+.env.*
+!.env.example
+*.env
+
+# Raw API responses and heavy/local-only files
+pipeline/data/raw/
 *.parquet
-*.csv
 *.duckdb
 *.db
 *.sqlite
 
-# Credentials
-.env
-.env.*
-!.env.example
-
 # Python
 __pycache__/
+*.pyc
 .ipynb_checkpoints/
 .venv/
 venv/
-*.pyc
 
 # Frontend
 node_modules/
 .next/
 
-# Operating system
+# OS
 Thumbs.db
 .DS_Store
-*.env
-pipeline/data/
 
-# Built pages embed the scored price/pop data: keep them out of the public repo
-public/*.html
-
-# site
-node_modules/
-.next/
-__pycache__/
-.venv/
+# NOTE: pipeline/data/ (CSVs and model outputs) and public/*.html are now
+# committable so the site can read the model scores. Keep this repo private:
+# PokemonPriceTracker's terms limit publicly sharing their price data.
