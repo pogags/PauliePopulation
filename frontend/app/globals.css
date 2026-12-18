@@ -25,3 +25,11 @@ input,select,button{background:var(--bg);border:1px solid var(--line);color:var(
 button{background:var(--accent);color:#111;border:0;font-weight:600;cursor:pointer}
 .tag{font-size:12px;color:var(--mute)}
 @media(max-width:700px){.g2,.g3{grid-template-columns:1fr}}
+
+.scroll{overflow-x:auto}
+.score{font-weight:700}.score.hot{color:var(--up)}.score.warm{color:var(--accent)}.score.cold{color:var(--mute)}
+.warn{color:var(--accent)}
+.chip{margin-left:8px;font-size:11px;padding:1px 6px;border-radius:99px;border:1px solid var(--accent);color:var(--accent)}
+.warnlist{color:var(--accent);margin:8px 0;padding-left:18px;font-size:12px}
+label.chk{flex-direction:row;align-items:center;gap:6px;padding-bottom:8px}
+a:hover{text-decoration:underline}
