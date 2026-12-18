@@ -4,4 +4,6 @@ export async function api(path) {
   if (!r.ok) throw new Error(`API ${path}: ${r.status}`);
   return r.json();
 }
-export const usd = (n) => n.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: n >= 1000 ? 0 : 2 });
+export const usd = (n) => n == null ? "–" : n.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: n >= 1000 ? 0 : 2 });
+export const int = (n) => n == null ? "–" : n.toLocaleString("en-US");
+export const tcg = (id) => `https://www.tcgplayer.com/product/${id}`;
