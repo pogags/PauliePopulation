@@ -1,1 +1,1 @@
-web: python server.py
+web: uvicorn backend.api.main:app --host :: --port $PORT
