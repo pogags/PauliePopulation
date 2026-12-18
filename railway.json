@@ -1,4 +1,4 @@
 {
   "$schema": "https://railway.com/railway.schema.json",
-  "deploy": { "startCommand": "python server.py", "healthcheckPath": "/health" }
+  "deploy": { "startCommand": "uvicorn backend.api.main:app --host :: --port $PORT" }
 }

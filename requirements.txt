@@ -1,1 +1,2 @@
-# no third-party packages needed to run the site
+fastapi
+uvicorn
